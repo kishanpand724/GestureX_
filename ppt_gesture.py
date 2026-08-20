@@ -2,13 +2,13 @@ def get_gesture(fingers):
     # fingers = [thumb, index, middle, ring, pinky]
 
     if fingers == [0,1,1,0,0]:
-        return "next"      # two fingers
+        return "next"     
 
     elif fingers == [0,0,0,0,0]:
-        return "prev"      # fist
+        return "prev"     
 
     elif fingers == [0,1,0,0,0]:
-        return "pointer"   # index finger
+        return "pointer"   
 
     else:
         return "none"
