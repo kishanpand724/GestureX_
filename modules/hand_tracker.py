@@ -1,5 +1,4 @@
-# ============================================================
-# hand_tracker.py — MediaPipe hand detection wrapper
+
 # ============================================================
 import cv2
 import mediapipe as mp
